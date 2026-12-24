@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tatsuya KAMEKAWA's Website</title>
+<meta name="claude:search" content="租税法学を中心とした公法学の研究者、亀川達哉の個人サイト。ホーム、略歴、研究、教育、リンクと、略歴・業績・リンクを1ページにまとめた英語版（English）を切り替えて閲覧できる。海と岬のイラストの下に、各ページへの入口が海の層のような大きな帯で並ぶ。研究者ホームページ、業績一覧、プロフィールサイト。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#071c27);--ink:light-dark(#0c2a37,#e6f1f3);--sub:light-dark(#48626d,#a5bec6);--line:light-dark(#c9d8dc,#24475a);--link:light-dark(#0f5f78,#8fd3e4);--pale:light-dark(#e3f0f2,#0d2b3a);--accent:light-dark(#c8401c,#ff9170);
+--s1:light-dark(#22728a,#1b5a6f);--s2:light-dark(#185d75,#154a5e);--s3:light-dark(#104a60,#103b4d);--s4:light-dark(#0a374a,#0b2d3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 "BIZ UDPGothic","Hiragino Sans","Yu Gothic","Meiryo",sans-serif;overflow-x:clip;word-break:auto-phrase;overflow-wrap:anywhere}
+.in{max-width:1120px;margin-inline:auto;padding-inline:max(5vw,16px)}
+h1,h2,h3,p,dl,dd{margin:0}h1,h2,h3{line-height:1.35;text-wrap:balance}
+a{color:var(--link);text-underline-offset:.25em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}h1:focus{outline:0}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:24px}
+.top .name{color:var(--ink);font-weight:700;text-decoration:none;padding-block:10px}
+.top nav{display:flex}
+.top nav a{display:grid;place-items:center;min-height:56px;padding-inline:18px;color:var(--ink);text-decoration:none;border-bottom:4px solid transparent;border-top:4px solid transparent}
+.top nav .en{margin-left:10px;position:relative}.top nav .en::before{content:"";position:absolute;left:-6px;top:14px;bottom:14px;border-left:1px solid var(--line)}
+.top nav a:hover{background:var(--pale)}
+.top nav a[aria-current]{font-weight:700;border-bottom-color:var(--accent)}
+@media(max-width:820px){.top .name{padding-block:8px 0;font-size:15px}.top nav{width:100%;justify-content:space-between}.top nav a{padding-inline:clamp(3px,1vw,14px);min-height:48px;font-size:16px}}
+</style>
+<header class="top"><div class="in">
+<a class="name" href="#home">Tatsuya KAMEKAWA</a>
+<nav aria-label="メインメニュー"><a href="#home">ホーム</a><a href="#profile">略歴</a><a href="#research">研究</a><a href="#teaching">教育</a><a href="#links">リンク</a><a class="en" href="#english" lang="en">English</a></nav>
+</div></header>
+
+<main>
+<style>
+.hero{position:relative;isolation:isolate;overflow:hidden;background:light-dark(#bfdfe6,#0b2636)}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero .in{padding-block:clamp(36px,5vw,64px) clamp(200px,19vw,230px)}
+.hero h1{font-size:clamp(40px,6.4vw,64px);line-height:1.15;letter-spacing:.04em}
+.hero .yomi{font-size:17px;margin-top:6px}
+.hero .lead{font-size:clamp(18px,2.2vw,22px);font-weight:700;line-height:1.6;margin-top:18px;max-width:22em}
+.k0{stop-color:light-dark(#a9d3de,#081d2b)}.k1{stop-color:light-dark(#fbe6da,#28495a)}
+.w0{stop-color:light-dark(#8fc3cf,#2b5d70)}.w1{stop-color:light-dark(#2b7c94,#1b5a6f)}
+.sea a{position:relative;display:block;color:#fff;text-decoration:none;background:var(--c)}
+.sea a>svg{position:absolute;left:0;bottom:calc(100% - 1px);width:100%;height:18px;fill:var(--c);pointer-events:none}
+.sea .in{display:grid;grid-template-columns:9em minmax(0,1fr) 48px;align-items:center;gap:20px;min-height:104px;padding-block:14px 24px}
+.sea b{font-size:clamp(26px,3.4vw,34px);line-height:1.2}
+.sea i{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:2px solid #fff;transition:transform .2s,background .2s}
+.sea i svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.sea a:hover i,.sea a:focus-visible i{background:#fff;color:#0a374a;transform:translateX(6px)}
+.sea a:hover b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.2em}
+.sea a:focus-visible{outline-color:#fff;outline-offset:-6px;z-index:1}
+.s1{--c:var(--s1)}.s2{--c:var(--s2)}.s3{--c:var(--s3)}.s4{--c:var(--s4)}
+.sea.small .in{min-height:76px;padding-block:8px 18px}.sea.small b{font-size:23px}
+@media(max-width:640px){.sea .in{grid-template-columns:minmax(0,1fr) 44px;gap:2px 16px;min-height:96px}.sea span{grid-row:2;font-size:15px;line-height:1.6}.sea i{grid-area:1/2/3/3;width:44px;height:44px}}
+</style>
+<div data-p="home">
+<section class="hero">
+<svg viewBox="0 0 1440 560" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop class="k0"/><stop class="k1" offset="1"/></linearGradient><linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop class="w0"/><stop class="w1" offset="1"/></linearGradient></defs>
+<rect width="1440" height="420" fill="url(#sky)"/>
+<circle cx="1130" cy="318" r="62" fill="light-dark(#fff6ee,#dfeef0)"/>
+<g fill="light-dark(#fff,#3b6072)" opacity=".62"><path d="M620 150c60-34 120-20 160-8 50-40 140-40 190-4 60-18 130-6 170 26H560c14-10 36-14 60-14z"/><path d="M1010 258c40-22 84-14 112-4 44-26 110-22 142 4 46-8 96 0 130 20H960c12-12 30-18 50-20z"/><path d="M-40 292c60-26 130-18 170-4 50-22 120-16 160 8 40-4 80 4 104 18H-40z"/></g>
+<path d="M760 402c50-10 84-26 130-28 50-2 74 14 120 10 60-6 90-34 150-34 80 0 180 20 280 12v44H760z" fill="light-dark(#9dbfc8,#2a5063)"/>
+<rect y="400" width="1440" height="160" fill="url(#wat)"/>
+<path d="M1068 402h124l22 12h-168zM1036 424h190l10 7h-214zM1066 444h132l14 7h-160z" fill="light-dark(#fff1e6,#cfe3e6)" opacity=".6"/>
+<path d="M1160 412c22-6 34-22 58-28 20-34 54-40 80-34 20-28 70-34 142-32v104c-90 6-200 4-280-10z" fill="light-dark(#3c7480,#173c4b)"/>
+<path d="M1160 412c40-4 70-10 104-8 60 2 110-14 176-12v30c-90 6-200 4-280-10z" fill="light-dark(#275a68,#0f2c39)"/>
+<path d="M1218 384c20-34 54-40 80-34 20-28 70-34 142-32v14c-60-2-104 6-124 32-30-8-62-2-82 26z" fill="light-dark(#6a9da3,#2b5a68)"/>
+<g><path d="M925 430h112l-18 26h-76z" fill="light-dark(#0c2a37,#04131b)"/><path d="M976 424V318l-46 106z" fill="light-dark(#fff,#e6f1f3)"/><path d="M984 424V306c34 34 48 76 50 118z" fill="light-dark(#d94a22,#ff8a66)"/><path d="M984 424V306c12 38 16 80 14 118z" fill="light-dark(#b23813,#dc6a48)"/><path d="M944 462h74l-12 6h-50zM958 476h48l-8 5h-32z" fill="light-dark(#d94a22,#ff8a66)" opacity=".55"/></g>
+<g fill="none" stroke="light-dark(#fff,#a5d3df)" stroke-width="3" stroke-linecap="round" opacity=".55"><path d="M90 440q30-9 60 0t60 0M330 470q26-8 52 0t52 0M560 432q24-7 48 0t48 0M700 484q30-9 60 0t60 0M180 505q30-9 60 0t60 0M1130 486q26-8 52 0t52 0M1310 462q24-7 48 0t48 0M480 520q26-8 52 0t52 0"/></g>
+</svg>
+<div class="in"><h1 tabindex="-1">亀川達哉</h1><p class="yomi">かめかわ　たつや</p><p class="lead">租税法学を中心とした公法学を研究しております。</p></div>
+</section>
+
+<nav class="sea" id="sea" aria-label="各ページへ">
+<a class="s1" href="#profile"><svg viewBox="0 0 1200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18V9C150-3 260 0 400 8s260 9 400 0 270-8 400 3v7z"/></svg><div class="in"><b>略歴</b><span>現在の所属、学位、学歴、職歴</span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></i></div></a>
+<a class="s2" href="#research"><svg viewBox="0 0 1200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18V4c130-6 250 6 380 9S640 2 780 2s280 14 420 6v10z"/></svg><div class="in"><b>研究</b><span>論文、判例評釈、その他書き物、口頭報告・講演</span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></i></div></a>
+<a class="s3" href="#teaching"><svg viewBox="0 0 1200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18V11C120 14 240 0 390 2s250 13 400 11 260-14 410-8v13z"/></svg><div class="in"><b>教育</b><span>担当する講義等に関する情報（工事中）</span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></i></div></a>
+<a class="s4" href="#links"><svg viewBox="0 0 1200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18V5c160-8 270 8 420 8S660 1 820 3s250 13 380 5v10z"/></svg><div class="in"><b>リンク</b><span>学習資源等へのリンク（工事中）</span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></i></div></a>
+</nav>
+
+<style>
+.pad{padding-block:clamp(40px,6vw,72px)}
+.ext{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,48px);margin-top:36px}
+.ext h2{font-size:22px}.ext h2 a{display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.ext svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ext p{font-size:16px;margin-top:4px}
+@media(max-width:760px){.ext{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pad"><div class="in">
+<p>このWebサイトには、プロフィールや研究業績、教育に関する情報を掲載しております。</p>
+<div class="ext">
+<div><h2><a href="https://researchmap.jp/tkamekawa">researchmap<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L18 6M9 6h9v9"/></svg></a></h2><p>研究業績等を掲載しております。また、研究者の方はログインしていただくと連絡先も表示される設定となっております。</p></div>
+<div><h2><a href="https://tkamekawa.hatenablog.com/">ブログ<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L18 6M9 6h9v9"/></svg></a></h2><p>書いたもの、話したことに関して紹介する記事を掲載しております。気になるトピックに関して、ある程度まとまった文章を掲載することもあるかもしれません。</p></div>
+<div><h2><a href="https://x.com/tkamekawa_tax">X（旧Twitter）<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L18 6M9 6h9v9"/></svg></a></h2><p>租税法関係の気になる新刊やニュース等、日常的な情報発信...とまでは言いませんが、気まぐれにつぶやいています。</p></div>
+</div></div></section>
+</div>
+
+<style>
+.head{color:#fff;background:var(--s2)}
+.head .in{padding-block:clamp(28px,4vw,48px)}
+.head h1{font-size:clamp(34px,5vw,48px)}
+.blk{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px 32px;padding-block:32px;border-top:1px solid var(--line)}
+.blk:first-child{border-top:0;padding-top:0}
+.blk h2{font-size:24px}
+.big{font-size:clamp(19px,2.4vw,23px);font-weight:700;line-height:1.6}
+.when{display:grid;grid-template-columns:12.5em minmax(0,1fr);gap:18px 24px}
+.when dt{color:var(--sub);font-variant-numeric:tabular-nums}
+.when .now{color:var(--accent);font-weight:700}
+@media(max-width:760px){.blk{grid-template-columns:minmax(0,1fr)}.when{grid-template-columns:minmax(0,1fr);gap:0}.when dd{margin-bottom:18px}.when dd:last-child{margin:0}}
+</style>
+<div data-p="profile" hidden>
+<div class="head" style="background:var(--s1)"><div class="in"><h1 tabindex="-1">略歴</h1></div></div>
+<div class="in pad">
+<section class="blk"><h2>現在</h2><p class="big">独立行政法人日本学術振興会 特別研究員（PD）</p></section>
+<section class="blk"><h2>学位</h2><p class="big">博士（法学）（東京大学、2026年9月）</p></section>
+<section class="blk"><h2>学歴</h2><dl class="when"><dt>2023年4月-2026年9月</dt><dd>東京大学大学院法学政治学研究科総合法政専攻博士後期課程</dd><dt>2020年4月-2023年3月</dt><dd>東京大学大学院法学政治学研究科法曹養成専攻</dd><dt>2016年4月-2020年3月</dt><dd>中央大学法学部法律学科</dd></dl></section>
+<section class="blk"><h2>職歴</h2><dl class="when"><dt class="now">2026年10月-</dt><dd>独立行政法人日本学術振興会 特別研究員（PD）</dd><dt>2025年4月-2026年9月</dt><dd>独立行政法人日本学術振興会 特別研究員（DC2）</dd></dl></section>
+</div></div>
+
+<style>
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin-block:24px 44px}
+.jump button{font:inherit;font-size:16px;color:var(--link);background:var(--pale);border:0;border-radius:24px;min-height:44px;padding:6px 20px;cursor:pointer}
+.jump button:hover{background:var(--link);color:var(--bg)}
+.work+.work{margin-top:34px}
+.work h3{font-size:18px;line-height:1.75;text-wrap:pretty}
+.work .ser{font-size:15px;color:var(--sub)}
+.work .src{margin-top:8px}
+.none{color:var(--sub)}
+</style>
+<div data-p="research" hidden>
+<div class="head"><div class="in"><h1 tabindex="-1">研究</h1></div></div>
+<div class="in pad">
+<p>上からより新しい順に並んでおります。なお、オープンアクセスのものに関してはリンクを付しております。</p>
+<div class="jump" role="group" aria-label="業績の種類へ移動"><button type="button" data-to="r1">論文</button><button type="button" data-to="r2">判例評釈</button><button type="button" data-to="r3">その他書き物</button><button type="button" data-to="r4">口頭報告・講演</button></div>
+<div>
+<section class="blk" id="r1"><h2>論文</h2><div>
+<article class="work"><h3><a href="https://www.crepe.e.u-tokyo.ac.jp/results/2026/crepedp192.html">「EBPM 推進のための自治体税務データプロジェクト」における地方税法上の論点 ―租税情報の学術研究目的での提供に関して―</a></h3><p class="src">東京大学政策評価研究教育センター（CREPE）Discussion Paper 192号（2026）</p></article>
+</div></section>
+<section class="blk" id="r2"><h2>判例評釈</h2><div>
+<article class="work"><p class="ser">最高裁判所民事判例研究 民集75巻7号 18</p><h3>相続税法55条に基づく申告の後にされた増額更正処分のうち上記申告税額を超える部分を取り消す旨の判決が確定した場合において、課税庁は、国税通則法所定の更正の除斥期間が経過した後に相続税法32条1号の規定による更正の請求に対する処分及び同法35条3項1号の規定による更正をするに際し、当該判決の拘束力によって当該判決に示された個々の財産の価額等を用いて税額等を計算すべき義務を負うか[令和3年6月24日第一小法廷判決]</h3><p class="src">法学協会雑誌142巻3・4号304頁（2025）</p></article>
+<article class="work"><p class="ser">行政判例研究〔706〕1124</p><h3>タックス・ヘイブン対策税制（CFC税制）における委任命令（租税特別措置法施行令39条の16第1項）適用の適法性［最判令和5年11月6日民集77巻8号1933頁］</h3><p class="src">自治研究101巻2号131頁（2025）</p></article>
+</div></section>
+<section class="blk" id="r3"><h2>その他書き物</h2><p class="none">現在、掲載している項目はありません。</p></section>
+<section class="blk" id="r4"><h2>口頭報告・講演</h2><p class="none">現在、掲載している項目はありません。</p></section>
+</div></div></div>
+
+<div data-p="teaching" hidden>
+<div class="head" style="background:var(--s3)"><div class="in"><h1 tabindex="-1">教育</h1></div></div>
+<div class="in pad"><p class="big">工事中</p><p>担当する講義等に関する情報を掲載する予定です。</p></div></div>
+
+<div data-p="links" hidden>
+<div class="head" style="background:var(--s4)"><div class="in"><h1 tabindex="-1">リンク</h1></div></div>
+<div class="in pad"><p class="big">工事中</p><p><a href="#home">ホーム</a>に掲載した私に関係するページへのリンク以外に、学習資源等へのアクセスを行うためのリンクを掲載する予定です。</p></div></div>
+<style>
+.eng{word-break:normal;overflow-wrap:break-word;line-height:1.6;font-size:16px}
+.eng .head p{font-size:18px;margin-top:6px}
+.eng .cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px clamp(32px,5vw,72px);padding-block:clamp(28px,4vw,44px) clamp(40px,5vw,64px)}
+.eng h2{font-size:22px;padding-bottom:8px;margin-bottom:14px;border-bottom:2px solid var(--line)}
+.eng h3{font-size:16px;line-height:1.55;text-wrap:pretty}
+.eng .grp{color:var(--sub);font-weight:400;margin:20px 0 6px}.eng .grp:first-of-type{margin-top:0}
+.eng .rows{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 18px}
+.eng .rows dt{white-space:nowrap;color:var(--sub)}
+.eng .work+.work{margin-top:20px}.eng .work p{margin-top:3px}
+.eng .note{font-size:15px;color:var(--sub);margin-top:22px}
+.eng .out{display:flex;flex-wrap:wrap;gap:0 32px;border-top:2px solid var(--line);padding-top:14px;grid-column:1/-1}
+.eng .out h2{border:0;margin:0;padding:8px 0}
+.eng .out a{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:700}
+.eng .out svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:680px){.eng .cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:960px){.eng .rows{grid-template-columns:minmax(0,1fr);gap:0}.eng .rows dd{margin-bottom:10px}}
+</style>
+<div class="eng" data-p="english" lang="en" hidden>
+<div class="head"><div class="in"><h1 tabindex="-1">Tatsuya KAMEKAWA</h1><p>I conduct research in public law, with a focus on tax law.</p></div></div>
+<div class="in cols">
+<section><h2>Profile</h2>
+<h3 class="grp">Current position</h3><p><strong>Research Fellow (PD), Japan Society for the Promotion of Science (JSPS)</strong></p>
+<h3 class="grp">Degree</h3><p>Doctor of Philosophy in Law (The University of Tokyo, September 2026)</p>
+<h3 class="grp">Education</h3><dl class="rows"><dt>Apr 2023 – Sep 2026</dt><dd>Doctoral Program, School of Legal and Political Studies, Graduate Schools for Law and Politics, The University of Tokyo</dd><dt>Apr 2020 – Mar 2023</dt><dd>School of Law, Graduate Schools for Law and Politics, The University of Tokyo</dd><dt>Apr 2016 – Mar 2020</dt><dd>Department of Law, Faculty of Law, Chuo University</dd></dl>
+<h3 class="grp">Employment</h3><dl class="rows"><dt>Oct 2026 – present</dt><dd>Research Fellow (PD), JSPS</dd><dt>Apr 2025 – Sep 2026</dt><dd>Research Fellow (DC2), JSPS</dd></dl>
+</section>
+<section><h2>Publications</h2>
+<h3 class="grp">Article</h3>
+<article class="work"><h3><a href="https://www.crepe.e.u-tokyo.ac.jp/results/2026/crepedp192.html">Local Tax Law Issues in the “Municipal Tax Data Project for Promoting EBPM”: On the Provision of Tax Information for Academic Research Purposes</a></h3><p>CREPE Discussion Paper No. 192, Center for Research and Education in Program Evaluation, The University of Tokyo (2026)</p></article>
+<h3 class="grp">Case notes</h3>
+<article class="work"><h3>The Binding Effect of a Final Judgment Partially Revoking an Inheritance Tax Reassessment on Subsequent Dispositions under Articles 32(i) and 35(3)(i) of the Inheritance Tax Act</h3><p>Supreme Court, First Petty Bench, June 24, 2021, Minshu Vol. 75, No. 7</p><p><cite>Hogaku Kyokai Zasshi</cite> (Journal of the Jurisprudence Association), Vol. 142, No. 3/4, p. 304 (2025)</p></article>
+<article class="work"><h3>The Legality of Applying a Delegated Order (Article 39-16(1) of the Order for Enforcement of the Act on Special Measures Concerning Taxation) under Japan’s CFC Rules</h3><p>Supreme Court, November 6, 2023, Minshu Vol. 77, No. 8, p. 1933</p><p><cite>Jichi Kenkyu</cite>, Vol. 101, No. 2, p. 131 (2025)</p></article>
+<p class="note">All publications are in Japanese. English titles are translations for reference.</p>
+</section>
+<section class="out"><h2>Links</h2><a href="https://researchmap.jp/tkamekawa?lang=en">researchmap<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L18 6M9 6h9v9"/></svg></a><a href="https://tkamekawa.hatenablog.com/">Blog (in Japanese)<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L18 6M9 6h9v9"/></svg></a><a href="https://x.com/tkamekawa_tax">X (formerly Twitter)<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L18 6M9 6h9v9"/></svg></a></section>
+</div></div>
+</main>
+
+<nav class="sea small" id="more" aria-label="ほかのページへ" hidden style="margin-top:18px"></nav>
+<style>
+footer{background:light-dark(#062533,#04131b);color:#fff}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 28px;padding-block:22px}
+footer a{color:#fff;display:inline-block;padding-block:8px}footer div div{display:flex;flex-wrap:wrap;gap:4px 28px}
+</style>
+<footer><div class="in"><span>亀川達哉（Tatsuya KAMEKAWA）</span><div><a href="https://researchmap.jp/tkamekawa">researchmap</a><a href="https://tkamekawa.hatenablog.com/">ブログ</a><a href="https://x.com/tkamekawa_tax">X（旧Twitter）</a></div></div></footer>
+
+<script>
+{
+const views=[...document.querySelectorAll('[data-p]')],more=document.getElementById('more'),base=document.title;
+more.innerHTML=document.getElementById('sea').innerHTML;
+const show=first=>{
+  const id=location.hash.slice(1),v=views.find(x=>x.dataset.p===id)||views[0],p=v.dataset.p;
+  views.forEach(x=>x.hidden=x!==v);
+  more.hidden=p==='home'||p==='english';
+  document.documentElement.lang=p==='english'?'en':'ja';
+  more.querySelectorAll('a').forEach(a=>a.hidden=a.hash==='#'+p);
+  document.querySelectorAll('.top nav a').forEach(a=>a.hash==='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  const h=v.querySelector('h1');
+  document.title=p==='home'?base:(p==='english'?'English':h.textContent)+' | '+base;
+  if(!first){scrollTo(0,0);h.focus({preventScroll:true})}
+};
+addEventListener('hashchange',()=>show(false));
+document.querySelectorAll('[data-to]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.to).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})));
+show(true);
+}
+</script>
+</body>
+</html>
